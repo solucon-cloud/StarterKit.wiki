@@ -13,3 +13,5 @@ The following example includes basic code in Python to show a fully function API
 import httplib
 import json
 ```
+
+The API follows a session model, which means that for all transactions, you must first create a session with the SOLUCON platform as a context for the following API requests. All session requests must be directed to http://api.cospace.de or https://api.cospace.de, which serves as a “load-balancing” name for individual API servers within the platform.
