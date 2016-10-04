@@ -15,3 +15,5 @@ import json
 ```
 
 The API follows a session model, which means that for all transactions, you must first create a session with the SOLUCON platform as a context for the following API requests. All session requests must be directed to http://api.cospace.de or https://api.cospace.de, which serves as a “load-balancing” name for individual API servers within the platform.
+
+The GET /api/session call returns the session ID (sid) and the responsible server for this session. Further requests within this session must be addressed to this server only, because only this server has knowledge about the session data. This mechanism ensures a load-distribution between multiple API serving nodes in the cospace system. The sid and server information will also be sent by the server in form of HTTP cookies. Further requests within the session rely on re-transmitting sid to the server via the Authorization: Bearer <sid> header, via sid cookie, or it may be given as a sid URL parameter.
