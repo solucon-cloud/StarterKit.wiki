@@ -10,6 +10,6 @@ The REST API uses JSON as the underlying data serialization mechanism, because J
 The following example includes basic code in Python to show a fully function API session. The code can be literally re-used if Python is the language of choice, or just be taken as a further explanation of how to use the API. For Python, we include the HTTP and JSON libraries:
 
 ```Python
-    import httplib
-    import json
+import httplib
+import json
 ```
