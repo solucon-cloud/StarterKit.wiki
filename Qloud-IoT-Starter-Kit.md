@@ -3,3 +3,13 @@
 This document defines and describes the application programming interface (API). All of the functionality is exposed via the API, in fact, even the web-interface is a HTML5 application (“AJAX”) that solely relies on the API outlined in this document with no additional features. With this full-featured coverage, the API allows for almost unlimited possibilies to integrate its features into third-party systems, interfaces and products.
 
 The API is completely based on HTTP and follows a REST architecture, using JSON to encapsulate and serialize object data where applicable. This approach enables rapid integration of the API because of a simple, well-understood architecture and information content that can easily be read by both human beings and machines.
+
+## Example API Usage
+The REST API uses JSON as the underlying data serialization mechanism, because JSON is a quick, easy-to-read and fast technology. Parsers and encoders are available for virtually all programming languages and of course it’s the native way to express objects in Javascript, which is the major target of in-browser applications.
+
+The following example includes basic code in Python to show a fully function API session. The code can be literally re-used if Python is the language of choice, or just be taken as a further explanation of how to use the API. For Python, we include the HTTP and JSON libraries:
+
+```Python
+    import httplib
+    import json
+```
